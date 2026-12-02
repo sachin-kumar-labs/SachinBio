@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en" data-base-path=".">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sachin Kumar | SachinBio</title>
+  <meta name="description"
+    content="SachinBio — Personal bio-link page for Sachin Kumar: BCA Student, Aspiring SOC Analyst, and Cybersecurity Enthusiast from Patna, Bihar, India." />
+  <meta name="theme-color" content="#233645" />
+
+  <!-- Open Graph metadata for clean link previews -->
+  <meta property="og:title" content="Sachin Kumar | SachinBio" />
+  <meta property="og:description"
+    content="BCA Student | Aspiring SOC Analyst | Cybersecurity Enthusiast — Links, Resume, Certificates &amp; Contact." />
+  <meta property="og:type" content="website" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+
+  <!-- Typography with graceful system fallbacks -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Living rainy-day glass window backdrop -->
+  <div class="bg-scene" aria-hidden="true">
+    <div class="bg-scenery"></div>
+    <div class="bg-image"></div>
+    <div class="bg-mist"></div>
+    <canvas id="rainCanvas" class="bg-canvas bg-canvas--rain"></canvas>
+    <canvas id="glassCanvas" class="bg-canvas bg-canvas--glass"></canvas>
+    <div class="bg-glass-sheen"></div>
+  </div>
+
+  <main class="bio-shell">
+    <!-- Centered Profile Header -->
+    <header class="profile-section fade-in">
+      <div class="avatar-frame" id="avatarFrame">
+        <img id="profilePhoto" class="avatar-img hidden" src="" alt="Sachin Kumar profile photo" width="112"
+          height="112" />
+        <div id="avatarFallback" class="avatar-initials" aria-label="Sachin Kumar initials avatar">
+          SK
+        </div>
+      </div>
+
+      <h1 class="profile-name" id="profileName">Sachin Kumar</h1>
+      <p class="profile-tagline" id="profileTagline">
+        BCA Student | Aspiring SOC Analyst | Cybersecurity Enthusiast
+      </p>
+
+      <div class="profile-location" id="profileLocationRow">
+        <svg class="location-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+          <circle cx="12" cy="10" r="3" />
+        </svg>
+        <span id="profileLocation">Patna, Bihar, India</span>
+      </div>
+
+      <!-- Compact Social Icon Row -->
+      <nav class="social-row" id="socialRow" aria-label="Social media links"></nav>
+    </header>
+
+    <!-- Primary Bio Link Stack -->
+    <section class="links-section" aria-label="Primary links">
+      <div class="links-stack" id="linksStack"></div>
+    </section>
+
+    <!-- Minimal Footer -->
+    <footer class="bio-footer">
+      <p>&copy; <span id="currentYear"></span> <span id="footerName">Sachin Kumar</span> &middot; SachinBio</p>
+    </footer>
+  </main>
+
+  <!-- Contact Modal -->
+  <div class="modal-backdrop hidden" id="contactModal" role="dialog" aria-modal="true"
+    aria-labelledby="contactModalTitle">
+    <div class="modal-card glass-surface">
+      <div class="modal-header">
+        <div>
+          <h2 id="contactModalTitle">Contact Me</h2>
+          <p class="modal-subtitle" id="contactModalLocation">Patna, Bihar, India</p>
+        </div>
+        <button type="button" class="modal-close" id="closeContactModal" aria-label="Close contact dialog">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body" id="contactModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Non-intrusive Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- EmailJS Browser SDK for direct client-side email delivery -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en" data-base-path="..">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | SachinBio</title>
+  <meta
+    name="description"
+    content="Projects built by Sachin Kumar — LogsTracker and cybersecurity web tools."
+  />
+  <meta name="theme-color" content="#233645" />
+
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <!-- Living rainy-day glass window backdrop -->
+  <div class="bg-scene" aria-hidden="true">
+    <div class="bg-scenery"></div>
+    <div class="bg-image"></div>
+    <div class="bg-mist"></div>
+    <canvas id="rainCanvas" class="bg-canvas bg-canvas--rain"></canvas>
+    <canvas id="glassCanvas" class="bg-canvas bg-canvas--glass"></canvas>
+    <div class="bg-glass-sheen"></div>
+  </div>
+
+  <main class="bio-shell bio-shell--wide fade-in">
+    <!-- Navigation Topbar -->
+    <div class="page-topbar">
+      <a href="../index.html" class="back-btn glass-surface">
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="m12 19-7-7 7-7" />
+          <path d="M19 12H5" />
+        </svg>
+        <span>Back to SachinBio</span>
+      </a>
+    </div>
+
+    <!-- Page Heading -->
+    <header class="page-header">
+      <span class="page-badge">Projects</span>
+      <h1 class="page-title">Projects &amp; Builds</h1>
+      <p class="page-subtitle">
+        Selected technical builds by Sachin Kumar. Open a project below to view its live deployment.
+      </p>
+    </header>
+
+    <!-- Projects List (populated dynamically from script.js) -->
+    <section class="projects-grid" id="projectsGrid" aria-label="Projects"></section>
+
+    <!-- Minimal Footer -->
+    <footer class="bio-footer">
+      <p>&copy; <span id="currentYear"></span> <span id="footerName">Sachin Kumar</span> &middot; SachinBio</p>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="../script.js"></script>
+</body>
+</html>
